@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Sederhana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+    </div>
+    
+    <div class="container">
+        <div class="calculator">
+            <div class="calculator-header">
+                <div class="header-icon">🧮</div>
+                <h1>Kalkulator</h1>
+                <div class="header-subtitle">MODERN CALCULATOR</div>
+            </div>
+            <div class="display">
+                <div class="display-label">HASIL</div>
+                <input type="text" id="display" readonly value="0">
+            </div>
+            <div class="buttons">
+                <button class="btn btn-clear" onclick="clearDisplay()">
+                    <span class="btn-text">C</span>
+                </button>
+                <button class="btn btn-operator" onclick="deleteLast()">
+                    <span class="btn-text">⌫</span>
+                </button>
+                <button class="btn btn-operator" onclick="appendToDisplay('/')">
+                    <span class="btn-text">÷</span>
+                </button>
+                <button class="btn btn-operator btn-equals" onclick="calculate()">
+                    <span class="btn-text">=</span>
+                </button>
+                
+                <button class="btn btn-number" onclick="appendToDisplay('7')">
+                    <span class="btn-text">7</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('8')">
+                    <span class="btn-text">8</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('9')">
+                    <span class="btn-text">9</span>
+                </button>
+                <button class="btn btn-operator" onclick="appendToDisplay('*')">
+                    <span class="btn-text">×</span>
+                </button>
+                
+                <button class="btn btn-number" onclick="appendToDisplay('4')">
+                    <span class="btn-text">4</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('5')">
+                    <span class="btn-text">5</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('6')">
+                    <span class="btn-text">6</span>
+                </button>
+                <button class="btn btn-operator" onclick="appendToDisplay('-')">
+                    <span class="btn-text">−</span>
+                </button>
+                
+                <button class="btn btn-number" onclick="appendToDisplay('1')">
+                    <span class="btn-text">1</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('2')">
+                    <span class="btn-text">2</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('3')">
+                    <span class="btn-text">3</span>
+                </button>
+                <button class="btn btn-operator" onclick="appendToDisplay('+')">
+                    <span class="btn-text">+</span>
+                </button>
+                
+                <button class="btn btn-number btn-zero" onclick="appendToDisplay('0')">
+                    <span class="btn-text">0</span>
+                </button>
+                <button class="btn btn-number" onclick="appendToDisplay('.')">
+                    <span class="btn-text">.</span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
